@@ -1,1 +1,1 @@
-Velkommen til min Sstudieteknik wiki!
+Velkommen til min Studieteknik wiki!
