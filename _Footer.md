@@ -2,4 +2,4 @@
 
 *Det er sejt!*
 
-Som en eller anden poet sikkert sagde: > Hjælp. Jeg er fanget i Markdown.
+Som en eller anden poet sikkert sagde: >"Hjælp. Jeg er fanget i Markdown."
