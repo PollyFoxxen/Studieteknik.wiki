@@ -1,1 +1,1 @@
-Studieteknik yay
+_suk_
