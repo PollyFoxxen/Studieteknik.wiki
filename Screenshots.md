@@ -12,7 +12,7 @@
 
 # 7: ![image](https://github.com/PollyFoxxen/Studieteknik/assets/85847064/d698f461-15ab-4f75-b55b-7fa869ab7ec0)
 
-# 8: ![![image](https://github.com/PollyFoxxen/Studieteknik/assets/85847064/349a2760-419f-4674-a67d-05c14d7f7566))
+# 8: ![image](https://github.com/PollyFoxxen/Studieteknik/assets/85847064/dc0f7c16-5960-4fd4-a8b5-3a4760ecb63c)
 
 
 
