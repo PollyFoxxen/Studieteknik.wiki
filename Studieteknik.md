@@ -13,3 +13,7 @@
 8. [Tilykke!](https://github.com/PollyFoxxen/Studieteknik/wiki/Screenshots#8-)
 
 ### Mit [Board](https://github.com/users/PollyFoxxen/projects/1)
+
+# USE CASE
+1. [UseCase](![UML use case diagram](https://github.com/PollyFoxxen/Studieteknik/assets/85847064/5b63dd29-8a46-4ee1-9c2b-fe8cd4a94495)
+)
