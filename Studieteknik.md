@@ -17,3 +17,6 @@
 # USE CASE
 1. [UseCase](![UML use case diagram](https://github.com/PollyFoxxen/Studieteknik/assets/85847064/5b63dd29-8a46-4ee1-9c2b-fe8cd4a94495)
 )
+#
+2. [Wireframe](![image](https://github.com/PollyFoxxen/Studieteknik/assets/85847064/58d9f15b-1d64-4077-a79f-4852416ac1e6)
+)
