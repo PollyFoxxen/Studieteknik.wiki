@@ -1,3 +1,8 @@
-Use case til TEC.
+# Use case til TEC.
 
+### 1: Diagram
 ![UML use case diagram](https://github.com/PollyFoxxen/Studieteknik/assets/85847064/cd032c50-0023-4918-b205-27353ee5327e)
+
+### 2: Use Case
+![Use Case](https://github.com/PollyFoxxen/Studieteknik/assets/85847064/299636e1-2b4d-45db-b49c-971f744b4709)
+
