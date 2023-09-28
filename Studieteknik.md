@@ -19,3 +19,18 @@
 
 #
 ### 2: ![image](https://github.com/PollyFoxxen/Studieteknik/assets/85847064/58d9f15b-1d64-4077-a79f-4852416ac1e6)
+
+
+
+
+
+
+
+
+
+
+
+
+
+### 1: Noter
+[Link til noter](https://github.com/PollyFoxxen/Studieteknik/wiki/Noter-om-notetagning)
