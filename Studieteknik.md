@@ -18,10 +18,10 @@
 ### 1: ![UML use case diagram](https://github.com/PollyFoxxen/Studieteknik/assets/85847064/5b63dd29-8a46-4ee1-9c2b-fe8cd4a94495)
 
 # DIAGRAM
-### 2: ![image](https://github.com/PollyFoxxen/Studieteknik/assets/85847064/58d9f15b-1d64-4077-a79f-4852416ac1e6)
+### 2: ![Diagram](https://github.com/PollyFoxxen/Studieteknik/assets/85847064/58d9f15b-1d64-4077-a79f-4852416ac1e6)
 
 # MOCKUP 
-### 3: ![mockup](https://github.com/PollyFoxxen/Studieteknik/assets/85847064/3f1f3335-7a43-4477-8014-33642d9bd610)
+### 3: ![Mockup](https://github.com/PollyFoxxen/Studieteknik/assets/85847064/57e107bb-b0b7-4e96-b850-7b5517dc0f61)
 
 
 
