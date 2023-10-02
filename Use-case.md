@@ -9,4 +9,8 @@
 ### 3: Mockup
 ![Mockup](https://github.com/PollyFoxxen/Studieteknik/assets/85847064/cbcd5cd3-15f1-464d-b287-72c27c277383)
 
+### 4: Use Case Beskrivelse
+![Use Case beskrivelse](https://github.com/PollyFoxxen/Studieteknik/assets/85847064/3f819887-ba05-4b51-9f08-3e1b3b12fbac)
+
+
 
