@@ -23,12 +23,8 @@
 # MOCKUP 
 ### 3: ![Mockup](https://github.com/PollyFoxxen/Studieteknik/assets/85847064/57e107bb-b0b7-4e96-b850-7b5517dc0f61)
 
-
-
-
-
-
-
+# USE CASE BESKRIVELSE
+### 4: ![Use Case beskrivelse](https://github.com/PollyFoxxen/Studieteknik/assets/85847064/3f819887-ba05-4b51-9f08-3e1b3b12fbac)
 
 
 
